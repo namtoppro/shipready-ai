@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "kind": "local",
+  "subject": "sample-shop",
+  "revision": "abc1234",
+  "checks": {
+    "payment-replay": {
+      "source": "tests/orders.py#test_retry",
+      "observed": {"deliveries": 2, "grants": 1, "orders": 1}
+    }
+  }
+}

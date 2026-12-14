@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.coverage
+.venv/
+.DS_Store
+.env*
+shipready-local/
